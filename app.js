@@ -320,3 +320,4 @@ function loadStock() {
 
 }
 import "./seed.js";
+import "./orders.js";

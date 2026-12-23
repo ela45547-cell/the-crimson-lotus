@@ -319,3 +319,4 @@ function loadStock() {
     );
 
 }
+import "./seed.js";

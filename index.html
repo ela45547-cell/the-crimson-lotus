@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Crimson Lotus | Kitchen Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/logo.png" alt="The Crimson Lotus Logo" width="120">
+
+        <h1>The Crimson Lotus</h1>
+        <p>Tradition in Every Petal</p>
+        <p>Chinese Fine Dining</p>
+    </header>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#menu">Menu</a>
+        <a href="#orders">New Order</a>
+        <a href="#kitchen">Kitchen</a>
+        <a href="#inventory">Inventory</a>
+        <a href="#deliveries">Deliveries</a>
+        <a href="#reports">Reports</a>
+    </nav>
+
+    <main>
+
+        <section id="dashboard">
+            <h2>Kitchen Dashboard</h2>
+
+            <p>
+                The Crimson Lotus brings together the
+                delicate flavours of Cantonese cooking
+                and the bold spices of Sichuan cuisine.
+                Our kitchen celebrates fresh ingredients,
+                traditional techniques and carefully
+                balanced flavours.
+            </p>
+
+            <div id="statistics"></div>
+            <div id="alerts"></div>
+        </section>
+
+        <section id="menu">
+            <h2>Our Menu</h2>
+
+            <input type="search"
+                   id="searchMenu"
+                   placeholder="Search dishes...">
+
+            <div id="menuItems"></div>
+        </section>
+
+        <section id="orders">
+            <h2>New Order</h2>
+
+            <div id="cart"></div>
+
+            <h3>Total: $<span id="total">0.00</span></h3>
+
+            <button id="placeOrder">
+                Place Order
+            </button>
+        </section>
+
+        <section id="kitchen">
+            <h2>Kitchen Orders</h2>
+
+            <div class="order-board">
+
+                <div class="order-column">
+                    <h3>New</h3>
+                    <div id="newOrders"></div>
+                </div>
+
+                <div class="order-column">
+                    <h3>Preparing</h3>
+                    <div id="preparingOrders"></div>
+                </div>
+
+                <div class="order-column">
+                    <h3>Ready</h3>
+                    <div id="readyOrders"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="inventory">
+            <h2>Stock Management</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Quantity</th>
+                        <th>Unit</th>
+                        <th>Minimum Level</th>
+                        <th>Storage Area</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="stockTable"></tbody>
+            </table>
+        </section>
+
+        <section id="deliveries">
+            <h2>New Delivery</h2>
+
+            <form id="deliveryForm">
+
+                <label for="ingredient">
+                    Select Ingredient
+                </label>
+
+                <select id="ingredient" required>
+                </select>
+
+                <label for="deliveryQuantity">
+                    Quantity
+                </label>
+
+                <input type="number"
+                       id="deliveryQuantity"
+                       min="0.01"
+                       step="any"
+                       required>
+
+                <button type="submit">
+                    Add to Stock
+                </button>
+
+            </form>
+        </section>
+
+        <section id="reports">
+            <h2>Restaurant Reports</h2>
+
+            <h3>Completed Orders</h3>
+            <div id="completedOrders"></div>
+
+            <h3>Most Prepared Dishes</h3>
+            <div id="popularDishes"></div>
+
+            <h3>Low Stock Ingredients</h3>
+            <div id="lowStock"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 The Crimson Lotus</p>
+        <p>Kitchen Management System</p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
